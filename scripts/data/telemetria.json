@@ -1,0 +1,597 @@
+[
+  {
+    "timestamp": {
+      "$date": "2026-08-18T11:00:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000001"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000001"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 2500,
+      "presion_turbo_bar": 0.6,
+      "temperatura_aceite_c": 82,
+      "voltaje_alternador": 14.0
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-08-18T11:05:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000001"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000001"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3200,
+      "presion_turbo_bar": 0.9,
+      "temperatura_aceite_c": 86,
+      "voltaje_alternador": 14.1
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-08-18T11:10:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000001"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000001"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3800,
+      "presion_turbo_bar": 1.1,
+      "temperatura_aceite_c": 90,
+      "voltaje_alternador": 14.1
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-08-18T11:15:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000001"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000001"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 4500,
+      "presion_turbo_bar": 1.2,
+      "temperatura_aceite_c": 95,
+      "voltaje_alternador": 14.1
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-08-18T11:20:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000001"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000001"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 5000,
+      "presion_turbo_bar": 1.3,
+      "temperatura_aceite_c": 98,
+      "voltaje_alternador": 14.0
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-08-18T11:25:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000001"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000001"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 4200,
+      "presion_turbo_bar": 1.0,
+      "temperatura_aceite_c": 96,
+      "voltaje_alternador": 14.1
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-15T15:00:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000002"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000002"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 2800,
+      "presion_turbo_bar": 0.8,
+      "presion_objetivo_bar": 0.8,
+      "temperatura_aceite_c": 84
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-15T15:05:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000002"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000002"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3500,
+      "presion_turbo_bar": 1.1,
+      "presion_objetivo_bar": 1.1,
+      "temperatura_aceite_c": 88
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-15T15:10:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000002"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000002"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 4200,
+      "presion_turbo_bar": 1.3,
+      "presion_objetivo_bar": 1.3,
+      "temperatura_aceite_c": 93
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-15T15:15:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000002"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000002"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 4900,
+      "presion_turbo_bar": 1.4,
+      "presion_objetivo_bar": 1.4,
+      "temperatura_aceite_c": 97
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-15T15:20:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000002"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000002"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 5600,
+      "presion_turbo_bar": 1.4,
+      "presion_objetivo_bar": 1.4,
+      "temperatura_aceite_c": 101
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-15T15:25:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000002"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000002"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 6000,
+      "presion_turbo_bar": 1.35,
+      "presion_objetivo_bar": 1.4,
+      "temperatura_aceite_c": 103
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-05T09:00:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000003"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000003"
+      },
+      "tipo_prueba": "Prueba en calle - Post mantenimiento"
+    },
+    "mediciones": {
+      "rpm": 900,
+      "temperatura_aceite_c": 70,
+      "presion_gnc_bar": 9.5
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-05T09:05:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000003"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000003"
+      },
+      "tipo_prueba": "Prueba en calle - Post mantenimiento"
+    },
+    "mediciones": {
+      "rpm": 2200,
+      "temperatura_aceite_c": 78,
+      "presion_gnc_bar": 9.1
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-05T09:10:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000003"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000003"
+      },
+      "tipo_prueba": "Prueba en calle - Post mantenimiento"
+    },
+    "mediciones": {
+      "rpm": 3000,
+      "temperatura_aceite_c": 84,
+      "presion_gnc_bar": 8.8
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-05T09:15:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000003"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000003"
+      },
+      "tipo_prueba": "Prueba en calle - Post mantenimiento"
+    },
+    "mediciones": {
+      "rpm": 2600,
+      "temperatura_aceite_c": 86,
+      "presion_gnc_bar": 8.6
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-05T09:20:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000003"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000003"
+      },
+      "tipo_prueba": "Prueba en calle - Post mantenimiento"
+    },
+    "mediciones": {
+      "rpm": 1500,
+      "temperatura_aceite_c": 85,
+      "presion_gnc_bar": 8.4
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:00:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3000,
+      "presion_turbo_bar": 1.0,
+      "temperatura_aceite_c": 88,
+      "afr": 13.2
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:05:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3800,
+      "presion_turbo_bar": 1.4,
+      "temperatura_aceite_c": 92,
+      "afr": 12.0
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:10:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 4600,
+      "presion_turbo_bar": 1.6,
+      "temperatura_aceite_c": 97,
+      "afr": 11.6
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:15:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 5400,
+      "presion_turbo_bar": 1.8,
+      "temperatura_aceite_c": 103,
+      "afr": 11.5
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:20:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 6200,
+      "presion_turbo_bar": 1.8,
+      "temperatura_aceite_c": 108,
+      "afr": 11.7
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:25:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 6800,
+      "presion_turbo_bar": 1.7,
+      "temperatura_aceite_c": 112,
+      "afr": 11.9
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-09-22T16:30:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000004"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000004"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 5000,
+      "presion_turbo_bar": 1.3,
+      "temperatura_aceite_c": 105,
+      "afr": 12.4
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-10-14T10:00:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000008"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000008"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 1800,
+      "presion_turbo_bar": 0.7,
+      "temperatura_aceite_c": 86,
+      "temp_escape_c": 380
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-10-14T10:05:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000008"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000008"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 2400,
+      "presion_turbo_bar": 1.1,
+      "temperatura_aceite_c": 90,
+      "temp_escape_c": 470
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-10-14T10:10:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000008"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000008"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3000,
+      "presion_turbo_bar": 1.4,
+      "temperatura_aceite_c": 94,
+      "temp_escape_c": 560
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-10-14T10:15:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000008"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000008"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3600,
+      "presion_turbo_bar": 1.5,
+      "temperatura_aceite_c": 98,
+      "temp_escape_c": 610
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-10-14T10:20:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000008"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000008"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 3200,
+      "presion_turbo_bar": 1.3,
+      "temperatura_aceite_c": 99,
+      "temp_escape_c": 580
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-10-14T10:25:00.000Z"
+    },
+    "metadata": {
+      "vehiculo_id": {
+        "$oid": "6aa100000000000000000008"
+      },
+      "intervencion_id": {
+        "$oid": "6ab100000000000000000008"
+      },
+      "tipo_prueba": "Prueba en rodillo - Post Repro"
+    },
+    "mediciones": {
+      "rpm": 2000,
+      "presion_turbo_bar": 0.8,
+      "temperatura_aceite_c": 95,
+      "temp_escape_c": 430
+    }
+  }
+]

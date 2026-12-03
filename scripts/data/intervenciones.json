@@ -1,0 +1,330 @@
+[
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000001"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000001"
+    },
+    "dominio_vehiculo": "AB123CD",
+    "fecha": {
+      "$date": "2026-08-18T10:30:00Z"
+    },
+    "tipo_trabajo": "Reprogramación",
+    "descripcion_general": "Carga de mapa Stage 1 y revisión eléctrica",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 1 - Aumento de presión de turbo"
+      },
+      {
+        "componente": "Alternador",
+        "accion": "Reemplazo",
+        "detalle": "Salida estabilizada en 14V"
+      }
+    ],
+    "costo_total": 150000,
+    "estado": "Completada",
+    "mecanico_responsable": "Martín",
+    "garantia_dias": 90
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000002"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000002"
+    },
+    "dominio_vehiculo": "AD456EF",
+    "fecha": {
+      "$date": "2026-09-15T14:00:00Z"
+    },
+    "tipo_trabajo": "Reprogramación",
+    "descripcion_general": "Stage 2 con escape modificado",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 2 y Pops & Bangs"
+      },
+      {
+        "componente": "Escape",
+        "accion": "Modificación",
+        "detalle": "Instalación de Downpipe"
+      }
+    ],
+    "costo_total": 350000,
+    "estado": "Completada",
+    "mecanico_responsable": "Lucía",
+    "garantia_dias": 60
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000003"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000003"
+    },
+    "dominio_vehiculo": "AA789GH",
+    "fecha": {
+      "$date": "2026-09-05T09:00:00Z"
+    },
+    "tipo_trabajo": "Mantenimiento",
+    "descripcion_general": "Service general previo a revisión técnica",
+    "modificaciones": [
+      {
+        "componente": "Filtros",
+        "accion": "Reemplazo",
+        "detalle": "Filtro de aire y de aceite"
+      }
+    ],
+    "costo_total": 45000,
+    "estado": "Completada",
+    "mecanico_responsable": "Rodrigo"
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000004"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000004"
+    },
+    "dominio_vehiculo": "AF111AA",
+    "fecha": {
+      "$date": "2026-09-22T16:00:00Z"
+    },
+    "tipo_trabajo": "Potenciación",
+    "descripcion_general": "Stage 3 con turbo de mayor caudal",
+    "modificaciones": [
+      {
+        "componente": "Turbo",
+        "accion": "Reemplazo",
+        "detalle": "Instalación de turbo K04"
+      },
+      {
+        "componente": "Inyectores",
+        "accion": "Reemplazo",
+        "detalle": "Inyectores de 550cc"
+      },
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 3 mapa dedicado"
+      }
+    ],
+    "costo_total": 800000,
+    "estado": "Completada",
+    "mecanico_responsable": "Lucía",
+    "garantia_dias": 30
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000005"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000005"
+    },
+    "dominio_vehiculo": "AC222BB",
+    "fecha": {
+      "$date": "2026-09-25T10:00:00Z"
+    },
+    "tipo_trabajo": "Reprogramación",
+    "descripcion_general": "Primera reprogramación del vehículo",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 1"
+      }
+    ],
+    "costo_total": 180000,
+    "estado": "Completada",
+    "mecanico_responsable": "Martín"
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000006"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000006"
+    },
+    "dominio_vehiculo": "AE333CC",
+    "fecha": {
+      "$date": "2026-10-03T11:00:00Z"
+    },
+    "tipo_trabajo": "Mantenimiento",
+    "descripcion_general": "Cambio de kit de distribución",
+    "modificaciones": [
+      {
+        "componente": "Distribución",
+        "accion": "Reemplazo",
+        "detalle": "Correa y tensor"
+      }
+    ],
+    "costo_total": 95000,
+    "estado": "Completada",
+    "mecanico_responsable": "Rodrigo"
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000007"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000007"
+    },
+    "dominio_vehiculo": "AF444DD",
+    "fecha": {
+      "$date": "2026-10-10T15:30:00Z"
+    },
+    "tipo_trabajo": "Diagnóstico",
+    "descripcion_general": "Revisión por testigo de motor encendido",
+    "modificaciones": [
+      {
+        "componente": "Sensor",
+        "accion": "Revisión",
+        "detalle": "Sonda lambda fuera de rango"
+      }
+    ],
+    "costo_total": 20000,
+    "estado": "Completada",
+    "mecanico_responsable": "Rodrigo"
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000008"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000008"
+    },
+    "dominio_vehiculo": "AG555EE",
+    "fecha": {
+      "$date": "2026-10-14T09:30:00Z"
+    },
+    "tipo_trabajo": "Reprogramación",
+    "descripcion_general": "Stage 1 diésel con intercooler",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 1 diésel"
+      },
+      {
+        "componente": "Intercooler",
+        "accion": "Reemplazo",
+        "detalle": "Intercooler de mayor capacidad"
+      }
+    ],
+    "costo_total": 260000,
+    "estado": "Completada",
+    "mecanico_responsable": "Martín",
+    "garantia_dias": 90
+  },
+  {
+    "_id": {
+      "$oid": "6ab100000000000000000009"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000009"
+    },
+    "dominio_vehiculo": "AH666FF",
+    "fecha": {
+      "$date": "2026-11-02T13:00:00Z"
+    },
+    "tipo_trabajo": "Potenciación",
+    "descripcion_general": "Stage 2 con escape libre",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 2"
+      },
+      {
+        "componente": "Escape",
+        "accion": "Modificación",
+        "detalle": "Escape libre de 3 pulgadas"
+      },
+      {
+        "componente": "Intercooler",
+        "accion": "Reemplazo",
+        "detalle": "Intercooler frontal"
+      }
+    ],
+    "costo_total": 420000,
+    "estado": "Completada",
+    "mecanico_responsable": "Lucía",
+    "garantia_dias": 60
+  },
+  {
+    "_id": {
+      "$oid": "6ab10000000000000000000a"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa10000000000000000000a"
+    },
+    "dominio_vehiculo": "AI777GG",
+    "fecha": {
+      "$date": "2026-11-12T10:00:00Z"
+    },
+    "tipo_trabajo": "Reprogramación",
+    "descripcion_general": "Stage 1 en curso",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 1"
+      }
+    ],
+    "costo_total": 195000,
+    "estado": "En progreso",
+    "mecanico_responsable": "Martín"
+  },
+  {
+    "_id": {
+      "$oid": "6ab10000000000000000000b"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000001"
+    },
+    "dominio_vehiculo": "AB123CD",
+    "fecha": {
+      "$date": "2026-11-20T08:30:00Z"
+    },
+    "tipo_trabajo": "Mantenimiento",
+    "descripcion_general": "Cambio de aceite sintético",
+    "modificaciones": [
+      {
+        "componente": "Lubricación",
+        "accion": "Reemplazo",
+        "detalle": "Aceite 5W-30 y filtro"
+      }
+    ],
+    "costo_total": 38000,
+    "estado": "Completada",
+    "mecanico_responsable": "Rodrigo"
+  },
+  {
+    "_id": {
+      "$oid": "6ab10000000000000000000c"
+    },
+    "vehiculo_id": {
+      "$oid": "6aa100000000000000000006"
+    },
+    "dominio_vehiculo": "AE333CC",
+    "fecha": {
+      "$date": "2026-11-24T12:00:00Z"
+    },
+    "tipo_trabajo": "Reprogramación",
+    "descripcion_general": "Stage 1 solicitado y cancelado por el cliente",
+    "modificaciones": [
+      {
+        "componente": "ECU",
+        "accion": "Flasheo",
+        "detalle": "Stage 1"
+      }
+    ],
+    "costo_total": 0,
+    "estado": "Cancelada",
+    "mecanico_responsable": "Martín"
+  }
+]

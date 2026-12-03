@@ -1,0 +1,132 @@
+[
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000001"
+    },
+    "nombre": "Matías Quiroga",
+    "telefono": "+54 9 261 555-0101",
+    "email": "matias.quiroga@example.com",
+    "ciudad": "Mendoza",
+    "fecha_alta": {
+      "$date": "2025-03-12T00:00:00Z"
+    },
+    "repros_realizadas": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000002"
+    },
+    "nombre": "Valeria Ortiz",
+    "telefono": "+54 9 261 555-0102",
+    "email": "valeria.ortiz@example.com",
+    "ciudad": "Godoy Cruz",
+    "fecha_alta": {
+      "$date": "2025-05-30T00:00:00Z"
+    },
+    "repros_realizadas": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000003"
+    },
+    "nombre": "Hernán Bustos",
+    "telefono": "+54 9 261 555-0103",
+    "email": "hernan.bustos@example.com",
+    "ciudad": "San Martín",
+    "fecha_alta": {
+      "$date": "2025-07-08T00:00:00Z"
+    },
+    "repros_realizadas": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000004"
+    },
+    "nombre": "Camila Ferreyra",
+    "telefono": "+54 9 261 555-0104",
+    "email": "camila.ferreyra@example.com",
+    "ciudad": "Luján",
+    "fecha_alta": {
+      "$date": "2025-09-21T00:00:00Z"
+    },
+    "repros_realizadas": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000005"
+    },
+    "nombre": "Sergio Pereyra",
+    "telefono": "+54 9 261 555-0105",
+    "email": "sergio.pereyra@example.com",
+    "ciudad": "Maipú",
+    "fecha_alta": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "repros_realizadas": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000006"
+    },
+    "nombre": "Julieta Navarro",
+    "telefono": "+54 9 261 555-0106",
+    "email": "julieta.navarro@example.com",
+    "ciudad": "Mendoza",
+    "fecha_alta": {
+      "$date": "2026-01-15T00:00:00Z"
+    },
+    "repros_realizadas": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000007"
+    },
+    "nombre": "Diego Salvatierra",
+    "telefono": "+54 9 261 555-0107",
+    "email": "diego.salvatierra@example.com",
+    "ciudad": "Rivadavia",
+    "fecha_alta": {
+      "$date": "2026-02-27T00:00:00Z"
+    },
+    "repros_realizadas": 0
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000008"
+    },
+    "nombre": "Florencia Luna",
+    "telefono": "+54 9 261 555-0108",
+    "email": "florencia.luna@example.com",
+    "ciudad": "Junín",
+    "fecha_alta": {
+      "$date": "2026-04-10T00:00:00Z"
+    },
+    "repros_realizadas": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ac100000000000000000009"
+    },
+    "nombre": "Tomás Aguirre",
+    "telefono": "+54 9 261 555-0109",
+    "email": "tomas.aguirre@example.com",
+    "ciudad": "Mendoza",
+    "fecha_alta": {
+      "$date": "2026-06-18T00:00:00Z"
+    },
+    "repros_realizadas": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ac10000000000000000000a"
+    },
+    "nombre": "Paula Cardozo",
+    "telefono": "+54 9 261 555-0110",
+    "email": "paula.cardozo@example.com",
+    "ciudad": "Guaymallén",
+    "fecha_alta": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "repros_realizadas": 0
+  }
+]

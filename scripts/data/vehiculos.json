@@ -1,0 +1,236 @@
+[
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000001"
+    },
+    "dominio": "AB123CD",
+    "marca": "Peugeot",
+    "modelo": "307",
+    "anio": 2008,
+    "motor": "2.0 HDI",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000001"
+      },
+      "nombre": "Matías Quiroga",
+      "telefono": "+54 9 261 555-0101"
+    },
+    "estado_actual": {
+      "nivel_stage": 1,
+      "potencia_estimada_hp": 130
+    },
+    "presion_turbo_max_bar": 1.3
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000002"
+    },
+    "dominio": "AD456EF",
+    "marca": "Chevrolet",
+    "modelo": "Cruze",
+    "anio": 2019,
+    "motor": "1.4 Turbo",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000002"
+      },
+      "nombre": "Valeria Ortiz",
+      "telefono": "+54 9 261 555-0102"
+    },
+    "estado_actual": {
+      "nivel_stage": 2,
+      "potencia_estimada_hp": 185
+    },
+    "presion_turbo_max_bar": 1.4
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000003"
+    },
+    "dominio": "AA789GH",
+    "marca": "Volkswagen",
+    "modelo": "Gol Trend",
+    "anio": 2014,
+    "motor": "1.6",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000003"
+      },
+      "nombre": "Hernán Bustos",
+      "telefono": "+54 9 261 555-0103"
+    },
+    "estado_actual": {
+      "nivel_stage": 0,
+      "potencia_estimada_hp": 92
+    },
+    "sistema_combustible_alternativo": {
+      "tipo": "GNC",
+      "generacion": "5ta",
+      "capacidad_m3": 14
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000004"
+    },
+    "dominio": "AF111AA",
+    "marca": "Volkswagen",
+    "modelo": "Vento",
+    "anio": 2016,
+    "motor": "2.0 TSI",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000004"
+      },
+      "nombre": "Camila Ferreyra",
+      "telefono": "+54 9 261 555-0104"
+    },
+    "estado_actual": {
+      "nivel_stage": 3,
+      "potencia_estimada_hp": 320
+    },
+    "presion_turbo_max_bar": 1.8,
+    "modificaciones_audio": {
+      "potencia_w": 1200,
+      "subwoofer": true
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000005"
+    },
+    "dominio": "AC222BB",
+    "marca": "Ford",
+    "modelo": "Focus",
+    "anio": 2012,
+    "motor": "2.0 Duratec",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000005"
+      },
+      "nombre": "Sergio Pereyra",
+      "telefono": "+54 9 261 555-0105"
+    },
+    "estado_actual": {
+      "nivel_stage": 1,
+      "potencia_estimada_hp": 158
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000006"
+    },
+    "dominio": "AE333CC",
+    "marca": "Fiat",
+    "modelo": "Palio",
+    "anio": 2017,
+    "motor": "1.4",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000006"
+      },
+      "nombre": "Julieta Navarro",
+      "telefono": "+54 9 261 555-0106"
+    },
+    "estado_actual": {
+      "nivel_stage": 0,
+      "potencia_estimada_hp": 85
+    },
+    "sistema_combustible_alternativo": {
+      "tipo": "GNC",
+      "generacion": "4ta",
+      "capacidad_m3": 12
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000007"
+    },
+    "dominio": "AF444DD",
+    "marca": "Renault",
+    "modelo": "Clio",
+    "anio": 2010,
+    "motor": "1.2",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000007"
+      },
+      "nombre": "Diego Salvatierra",
+      "telefono": "+54 9 261 555-0107"
+    },
+    "estado_actual": {
+      "nivel_stage": 0,
+      "potencia_estimada_hp": 75
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000008"
+    },
+    "dominio": "AG555EE",
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "anio": 2020,
+    "motor": "2.8 TDI",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000008"
+      },
+      "nombre": "Florencia Luna",
+      "telefono": "+54 9 261 555-0108"
+    },
+    "estado_actual": {
+      "nivel_stage": 1,
+      "potencia_estimada_hp": 204
+    },
+    "presion_turbo_max_bar": 1.5
+  },
+  {
+    "_id": {
+      "$oid": "6aa100000000000000000009"
+    },
+    "dominio": "AH666FF",
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "anio": 2018,
+    "motor": "3.2 TDCi",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000009"
+      },
+      "nombre": "Tomás Aguirre",
+      "telefono": "+54 9 261 555-0109"
+    },
+    "estado_actual": {
+      "nivel_stage": 2,
+      "potencia_estimada_hp": 245
+    },
+    "presion_turbo_max_bar": 1.6,
+    "modificaciones_audio": {
+      "potencia_w": 800,
+      "subwoofer": false
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6aa10000000000000000000a"
+    },
+    "dominio": "AI777GG",
+    "marca": "Peugeot",
+    "modelo": "208",
+    "anio": 2021,
+    "motor": "1.6 THP",
+    "propietario": {
+      "cliente_id": {
+        "$oid": "6ac100000000000000000001"
+      },
+      "nombre": "Matías Quiroga",
+      "telefono": "+54 9 261 555-0101"
+    },
+    "estado_actual": {
+      "nivel_stage": 0,
+      "potencia_estimada_hp": 165
+    },
+    "presion_turbo_max_bar": 1.2
+  }
+]

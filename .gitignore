@@ -1,0 +1,13 @@
+# Secretos: NUNCA subir al repositorio
+*.key
+repro.key
+keyfile
+.env
+
+# Carpetas de datos y logs de los nodos del replica set (solo en la raíz del repo)
+/nodos/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
